@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.3] - 2026-12-05
+
+- TAG: [v1.0.3][1.0.3t]
+- COVERAGE: 94.83% -- 220/232 lines in 11 files
+- BRANCH COVERAGE: 83.33% -- 55/66 branches in 11 files
+- 71.19% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 45 project files since the last release:
   - code and tests (1)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [1.0.2] - 2026-11-17
 
@@ -173,7 +184,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Initial release
 
-[Unreleased]: https://github.com/galtzo-floss/active_security/compare/v1.0.2...HEAD
+[Unreleased]: https://github.com/galtzo-floss/active_security/compare/v1.0.3...HEAD
+[1.0.3]: https://github.com/galtzo-floss/active_security/compare/v1.0.2...v1.0.3
+[1.0.3t]: https://github.com/galtzo-floss/active_security/releases/tag/v1.0.3
 [1.0.2]: https://github.com/galtzo-floss/active_security/compare/v1.0.1...v1.0.2
 [1.0.2t]: https://github.com/galtzo-floss/active_security/releases/tag/v1.0.2
 [1.0.1]: https://github.com/pboling/sanitize_email/compare/v1.0.0...v1.0.1
