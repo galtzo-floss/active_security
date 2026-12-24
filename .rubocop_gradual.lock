@@ -1,7 +1,7 @@
 {
-  "Rakefile:3568909981": [
-    [257, 3, 16, "Rake/DuplicateTask: Task `test` is defined at both Rakefile:250 and Rakefile:257.", 850263259],
-    [260, 3, 16, "Rake/DuplicateTask: Task `spec` is defined at both Rakefile:236 and Rakefile:260.", 2494909563]
+  "Rakefile:3114564112": [
+    [271, 3, 16, "Rake/DuplicateTask: Task `test` is defined at both Rakefile:264 and Rakefile:271.", 850263259],
+    [274, 3, 16, "Rake/DuplicateTask: Task `spec` is defined at both Rakefile:250 and Rakefile:274.", 2494909563]
   ],
   "lib/active_security.rb:2323899519": [
     [56, 9, 23, "ThreadSafety/ClassInstanceVariable: Avoid class instance variables.", 4122870069],

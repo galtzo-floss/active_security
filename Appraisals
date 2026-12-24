@@ -156,3 +156,10 @@ appraise "rails-7-1" do
   #   gem "rspec-rails", "~> 6.0" # For Rails 6.1 & Rails 7.0 - 7.1
   eval_gemfile "modular/json/v2.gemfile"
 end
+
+appraise "perf" do
+  # Performance regression guards, for .github/workflows/perf.yml
+  # (Duel requires Ruby 3.4 or later)
+  eval_gemfile "modular/duel.gemfile"
+  eval_gemfile "modular/x_std_libs.gemfile"
+end
